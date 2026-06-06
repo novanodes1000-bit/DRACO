@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, CallbackContext
 
 TELEGRAM_BOT_TOKEN = '8903195192:AAHIBlWANs1lBOoSawCaLqEbY6t1YY8BMBg'
-ADMIN_USER_ID = 1072973715, 6725976964
+ADMIN_USER_ID = 6725976964
 USERS_FILE = 'users.txt'
 attack_in_progress = False
 
