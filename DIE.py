@@ -23,7 +23,7 @@ users = load_users()
 async def start(update: Update, context: CallbackContext):
     chat_id = update.effective_chat.id
     message = (
-        "*🔥 Welcome to the battlefield! 🔥*\n\n"
+        "*🔥 Welcome to NARUTO KING DDOS 🔥*\n\n"
         "*Use /attack <ip> <port> <duration>*\n"
         "*Let the war begin! ⚔️💥*"
     )
@@ -101,7 +101,7 @@ async def attack(update: Update, context: CallbackContext):
         f"*⚔️ Attack Launched! ⚔️*\n"
         f"*🎯 Target: {ip}:{port}*\n"
         f"*🕒 Duration: {duration} seconds*\n"
-        f"*🔥 Mayhem initiated! Let the battlefield ignite! 💥*"
+        f"*🔥 ATTACKING 
     ), parse_mode='Markdown')
 
     asyncio.create_task(run_attack(chat_id, ip, port, duration, context))
